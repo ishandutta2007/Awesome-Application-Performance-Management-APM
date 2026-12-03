@@ -131,6 +131,12 @@ Contributions are welcome! Please feel free to submit a Pull Request with new op
 ## 📄 License
 
 [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
+## Sector Overview & Market Dynamics
+
+The APM market is estimated at roughly **$10.3B in 2026** and projected to pass **$24B by 2034** (≈11% CAGR), while the wider observability tools and platforms market — APM plus logs, tracing, profiling and AIOps — sits near **$14.2B in 2026** and is tracking toward **$53B by 2035** at ≈16% CAGR. Estimates vary widely by definition; Mordor puts APM alone as high as $15.9B in 2026.
+
+The sector is **moderately fragmented, tilting toward concentration**. Datadog ($3.43B FY2025 revenue), Dynatrace ($2.05B ARR) and Splunk/AppDynamics inside Cisco together hold a large share of paid APM spend, and Gartner/IDC consistently place them in the leaders' quadrant — but the top three still account for well under half of total spend, and no vendor is a true winner-take-all. Below them sit Elastic, IBM Instana, New Relic, Oracle and dozens of regional and niche players, and the OpenTelemetry standard plus mature open-source projects (Grafana, Prometheus, SigNoz, Jaeger) keep downward pressure on price and make switching costs unusually low for an enterprise software category.
+
 ## SaaS / Hosted Platforms
 
 Sorted by company size (market capitalization, or last private valuation / acquisition price for privately held vendors), largest first.
