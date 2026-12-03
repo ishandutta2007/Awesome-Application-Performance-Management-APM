@@ -140,20 +140,23 @@ A curated list of the best open-source Application Performance Management (APM) 
 
 
 
-* [Oracle Cloud Infrastructure (OCI) Application Performance Monitoring](https://oracle.com) - Enterprise cloud APM suite providing deep visibility into end-user experience, distributed tracing, synthetic monitoring, and Oracle ERP/database diagnostics.
+| Product | What it does | Pricing (entry paid tier) | Free tier limits |
+| --- | --- | --- | --- |
 
-* [Datadog APM](https://datadoghq.com) - Cloud-scale application performance monitoring offering end-to-end distributed tracing, continuous profiler, database monitoring, Watchdog AI root-cause analysis, and RUM.
+| [Oracle Cloud Infrastructure (OCI) APM](https://oracle.com) | Enterprise cloud APM suite providing deep visibility into end-user experience, distributed tracing, synthetic monitoring, and Oracle ERP/database diagnostics. | $0.65 per billing unit of 100,000 tracing spans/hour (~$468/mo per unit if run 24×7), plus $0.02 per 10 synthetic monitor runs/hour | Always Free forever: 1 APM domain per region, 1,000 tracing spans/hour (excess spans throttled), 31-day trace retention, 10 synthetic monitor runs/hour. New accounts also get 30 days / $300 credit |
 
-* [New Relic APM 360](https://newrelic.com) - Full-stack observability platform delivering code-level diagnostics, distributed tracing, browser/mobile monitoring, and New Relic AI troubleshooting.
+| [Datadog APM](https://datadoghq.com) | Cloud-scale application performance monitoring offering end-to-end distributed tracing, continuous profiler, database monitoring, Watchdog AI root-cause analysis, and RUM. | $31 per APM host/month billed annually ($36 on-demand); $35 Pro, $40 Enterprise. Includes 1M indexed spans + 150 GB ingested spans per host/month | No free APM tier. 14-day full-platform trial; the separate Datadog Free plan covers 5 infrastructure hosts only, with 1-day metric retention |
 
-* [Dynatrace](https://dynatrace.com) - AI-powered enterprise observability platform featuring OneAgent automatic instrumentation, Smartscape dependency mapping, and Davis AI causal root-cause analysis.
+| [New Relic APM 360](https://newrelic.com) | Full-stack observability platform delivering code-level diagnostics, distributed tracing, browser/mobile monitoring, and New Relic AI troubleshooting. | $0.40/GB ingested data beyond the free allowance; Standard full-platform users $10 for the first seat + $99 per additional seat (max 5), Pro $349/user/yr | Free forever: 100 GB data ingest/month, 1 full-platform user (all 50+ capabilities incl. APM + distributed tracing), unlimited basic users, no credit card, no expiry |
 
-* [Cisco AppDynamics](https://appdynamics.com) - Enterprise APM and business performance monitoring solution mapping application code execution directly to real-time business transactions.
+| [Dynatrace](https://dynatrace.com) | AI-powered enterprise observability platform featuring OneAgent automatic instrumentation, Smartscape dependency mapping, and Davis AI causal root-cause analysis. | $58/month per 8 GiB host (Full-Stack Monitoring, billed at $0.01 per memory-GiB-hour); Infrastructure-only $29/month per host; containers $5 each, on an annual commitment | No perpetual free tier. 15-day free trial of the full platform (no credit card); trial ends and the environment is deactivated unless converted to a paid subscription |
 
-* [Elastic APM (Elastic Observability)](https://elastic.co) - Unified observability solution built on Elasticsearch combining OpenTelemetry-native APM, distributed tracing, logs, and AI Assistant diagnostics.
+| [Cisco AppDynamics](https://appdynamics.com) | Enterprise APM and business performance monitoring solution mapping application code execution directly to real-time business transactions. | Premium Edition (first tier with APM) from $33 per host (CPU core)/month billed annually; Enterprise Edition $50; Infrastructure-only $6/vCPU/month | No perpetual free tier. Free 15-day SaaS trial with full APM, database monitoring and transaction analytics, capped at 5 business transactions/minute and 1 agent per tier |
 
-* [IBM Instana](https://ibm.com) - Automated real-time APM platform delivering 1-second metric granularity, end-to-end trace capture, and automated dependency mapping for microservices.
+| [Elastic APM (Elastic Observability)](https://elastic.co) | Unified observability solution built on Elasticsearch combining OpenTelemetry-native APM, distributed tracing, logs, and AI Assistant diagnostics. | Elastic Cloud Hosted Standard from $99/month (120 GB storage, 2 availability zones); Serverless ingest from $0.09/GB and retention from $0.019/GB-month | No perpetual free cloud plan. 14-day Elastic Cloud trial: 1 hosted deployment with two 4 GB RAM instances + 240 GB storage (scale-down allowed) and 3 Serverless projects; self-managed Basic tier is free forever |
 
-* [Sentry](https://sentry.io) - Developer-first application monitoring platform uniting code-level error tracking, distributed performance tracing, profiling, and Seer AI debugging.
+| [IBM Instana](https://ibm.com) | Automated real-time APM platform delivering 1-second metric granularity, end-to-end trace capture, and automated dependency mapping for microservices. | SaaS from $23.10 per Managed Virtual Server (MVS)/month with a 10-MVS minimum (~$231/mo); PayPerUse from $0.04 per MVS-hour; Standard full-stack list price $75/MVS/month | No perpetual free tier. 14-day free trial with full platform access (unlimited apps/users during the trial) plus a no-install demo sandbox with 2-minute onboarding |
+
+| [Sentry](https://sentry.io) | Developer-first application monitoring platform uniting code-level error tracking, distributed performance tracing, profiling, and Seer AI debugging. | Team plan $26/month billed annually (or $29 monthly) for unlimited users, 50k errors, 5M spans, 5 GB logs and 50 replays/month; extra spans $2.00 per million | Free forever Developer plan: 1 user, 5,000 errors, 5M spans, 5 GB logs, 50 session replays, 1 uptime monitor, 1 cron monitor, 10 custom dashboards per month |
 # Awesome-Application-Performance-Management-APM
 
