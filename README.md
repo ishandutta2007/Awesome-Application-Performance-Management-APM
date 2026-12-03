@@ -107,11 +107,15 @@ Self-hostable and free-to-run APM, tracing, profiling and observability software
 
 ---
 
+<a id="sector-overview--market-dynamics"></a>
+
 ## 📈 Sector Overview & Market Dynamics
 
 The global **Application Performance Management (APM)** market is estimated at roughly **$10.3B in 2026** and projected to pass **$24B by 2034** (≈11% CAGR), while the wider **observability tools and platforms** market — APM plus logs, tracing, profiling and AIOps — sits near **$14.2B in 2026** and is tracking toward **$53B by 2035** at ≈16% CAGR. Definitions vary widely, and some analysts put APM alone as high as **$15.9B in 2026**.
 
 The sector is **moderately fragmented, tilting toward concentration**. Datadog ($3.43B FY2025 revenue), Dynatrace (~$2.05B ARR) and Splunk/AppDynamics inside Cisco hold a large share of paid APM spend and sit consistently in the leaders' quadrant — yet no vendor is close to winner-take-all, and the top three still account for well under half of total spend. Below them sit Elastic, IBM Instana, New Relic, Oracle and dozens of regional and niche vendors, while OpenTelemetry plus mature open-source projects (Grafana, Prometheus, SigNoz, Jaeger) keep downward pressure on price and make switching costs unusually low for enterprise software.
+
+<a id="saas--hosted-platforms"></a>
 
 ## ☁️ SaaS / Hosted Platforms
 
@@ -128,9 +132,13 @@ Commercial APM and observability platforms, sorted by **company size (revenue, l
 | [New Relic APM 360](https://newrelic.com/platform/application-performance-monitoring) | Full-stack observability with code-level diagnostics, distributed tracing and New Relic AI troubleshooting. | $0.40/GB ingested data beyond the free allowance; Standard full-platform users $10 for the first seat + $99 per additional seat (max 5), Pro $349/user/yr | Free forever: 100 GB data ingest/month, 1 full-platform user (all 50+ capabilities incl. APM and distributed tracing), unlimited basic users, no credit card, no expiry | ≈$1.0B annual revenue (last public, FY2023; private) |
 | [Sentry](https://sentry.io) | Developer-first error tracking, distributed performance tracing, profiling and Seer AI debugging. | Team plan $26/month billed annually (or $29 monthly) for unlimited users, 50k errors, 5M spans, 5 GB logs and 50 replays/month; extra spans $2.00 per million | Free forever Developer plan: 1 user, 5,000 errors, 5M spans, 5 GB logs, 50 session replays, 1 uptime monitor, 1 cron monitor, 10 custom dashboards per month | ≈$100M+ annual revenue ($3B Series E valuation) |
 
+<a id="contributing"></a>
+
 ## 🤝 Contributing
 
 Contributions are welcome! Please open a Pull Request with new open-source or SaaS APM tools, corrected pricing, or clearer descriptions. Keep entries alphabetical-independent but star-sorted within a section, and cite a public source for any price you change.
+
+<a id="support"></a>
 
 ## 💖 Support
 
@@ -141,12 +149,16 @@ Thank you for reading **Awesome Application Performance Management (APM)** 🙏 
 - 📢 **Share** it with your team, on your blog or in your community
 - ☕ **[Buy a coffee / sponsor the project](https://github.com/sponsors/ishandutta2007)** via the Sponsor Dashboard
 
+<a id="license"></a>
+
 ## 📄 License
 
 [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
 
 Released under CC0 1.0 — public domain, use it however you like.
 
-##  Star History
+<a id="star-history"></a>
+
+## ⭐ Star History
 
 [![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Application-Performance-Management-APM&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Application-Performance-Management-APM&type=date&legend=top-left)
