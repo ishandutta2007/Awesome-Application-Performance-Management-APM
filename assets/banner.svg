@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Awesome Application Performance Management (APM) Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="50%" stop-color="#1e1b4b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#c084fc" />
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#334155" stroke-width="0.6" stroke-opacity="0.35" />
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="300" rx="16" fill="url(#bgGrad)" />
+  <rect width="1200" height="300" rx="16" fill="url(#grid)" />
+
+  <!-- Dynamic Glowing Orbs (Background) -->
+  <circle cx="200" cy="80" r="160" fill="url(#orb1)">
+    <animate attributeName="cx" values="200;260;200" dur="10s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="80;110;80" dur="10s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="980" cy="220" r="180" fill="url(#orb2)">
+    <animate attributeName="cx" values="980;920;980" dur="12s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="220;180;220" dur="12s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Dynamic Telemetry / Trace Wave (Background, low opacity) -->
+  <path d="M 0 230 Q 150 180 300 220 T 600 210 T 900 230 T 1200 195" fill="none" stroke="url(#accentGrad)" stroke-width="2" stroke-opacity="0.35" stroke-dasharray="10 6">
+    <animate attributeName="stroke-dashoffset" values="0;-32" dur="2.5s" repeatCount="indefinite" />
+  </path>
+  <path d="M 0 250 Q 200 270 400 235 T 800 245 T 1200 225" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-opacity="0.2" stroke-dasharray="6 8">
+    <animate attributeName="stroke-dashoffset" values="0;28" dur="3.5s" repeatCount="indefinite" />
+  </path>
+
+  <!-- Animated Pulse Nodes -->
+  <circle cx="150" cy="205" r="4" fill="#38bdf8" opacity="0.7">
+    <animate attributeName="r" values="3;6;3" dur="2s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0.4;0.9;0.4" dur="2s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="1050" cy="210" r="4" fill="#c084fc" opacity="0.7">
+    <animate attributeName="r" values="3;6;3" dur="2.4s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0.4;0.9;0.4" dur="2.4s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Foreground Title & Subtitle (Always on top, never obscured) -->
+  <g text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <text x="600" y="128" font-size="42" font-weight="800" fill="#ffffff" letter-spacing="-0.5">
+      Awesome Application Performance Management
+    </text>
+    <text x="600" y="168" font-size="20" font-weight="500" fill="#cbd5e1">
+      Open-Source APM, Distributed Tracing, OpenTelemetry, eBPF Profiling &amp; SaaS Platforms
+    </text>
+    <!-- Subtle Accent Bar -->
+    <rect x="460" y="190" width="280" height="4" rx="2" fill="url(#accentGrad)" />
+  </g>
+</svg>
